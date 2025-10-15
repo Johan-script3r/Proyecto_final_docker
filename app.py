@@ -19,7 +19,7 @@ MYSQL_PORT = os.environ.get('MYSQL_PORT', '3306')
 MYSQL_DATABASE = 'medical_data'
 
 app.config['SECRET_KEY'] = os.environ.get('SECRET_KEY', 'mi_secreto')
-app.config['SQLALCHEMY_DATABASE_URI'] = f'mysql+pymysql://{MYSQL_USER}:{quote_plus(MYSQL_PASSWORD)}@{MYSQL_HOST}:{MYSQL_PORT}/{MYSQL_DATABASE}?charset=utf8mb4'
+app.config['SQLALCHEMY_DATABASE_URI'] = f'mysql+pymysql://johan:johanc@isladigital.xyz:3311/f58_johan'
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 app.config['SQLALCHEMY_ENGINE_OPTIONS'] = {
     'pool_pre_ping': True,
