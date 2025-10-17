@@ -4,7 +4,6 @@ from werkzeug.security import generate_password_hash, check_password_hash
 from datetime import datetime
 from flask import session
 import os
-import pymysql
 from urllib.parse import quote_plus
 from functools import wraps
 from flask import abort
@@ -12,11 +11,11 @@ from flask import abort
 
 app = Flask(__name__)
 
-MYSQL_USER = os.environ.get('MYSQL_USER', 'root')
-MYSQL_PASSWORD = os.environ.get('MYSQL_PASSWORD', '')
-MYSQL_HOST = os.environ.get('MYSQL_HOST', 'localhost')
-MYSQL_PORT = os.environ.get('MYSQL_PORT', '3306')
-MYSQL_DATABASE = 'medical_data'
+#MYSQL_USER = os.environ.get('MYSQL_USER', 'root')
+#MYSQL_PASSWORD = os.environ.get('MYSQL_PASSWORD', '')
+#MYSQL_HOST = os.environ.get('MYSQL_HOST', 'localhost')
+#MYSQL_PORT = os.environ.get('MYSQL_PORT', '3306')
+#MYSQL_DATABASE = 'medical_data'
 
 app.config['SECRET_KEY'] = os.environ.get('SECRET_KEY', 'mi_secreto')
 app.config['SQLALCHEMY_DATABASE_URI'] = f'mysql+pymysql://johan:johanc@isladigital.xyz:3311/f58_johan'
